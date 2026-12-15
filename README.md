@@ -13,7 +13,7 @@ PID speed control of 6 hub motors with encoders
 
 
 ##  Demo video
-https://youtu.be/YOUR-LINK-HERE
+(https://youtube.com/shorts/DTRpr_mCQsw?si=sqWLVIx7BJL_aCWx)
 
 
 ##  Software used
